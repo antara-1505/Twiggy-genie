@@ -1,0 +1,49 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; }
+
+.layout { display: flex; flex-direction: column; height: 100vh; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; background: #1e293b; border-bottom: 1px solid #334155; gap: 12px; flex-wrap: wrap; }
+.brand { font-size: 1.2rem; font-weight: 700; color: #38bdf8; }
+.profile-controls { display: flex; gap: 8px; flex-wrap: wrap; }
+.profile-controls input, .profile-controls select { padding: 6px 10px; border-radius: 6px; border: 1px solid #475569; background: #0f172a; color: #f8fafc; }
+.profile-controls button { padding: 6px 12px; border-radius: 6px; border: none; background: #38bdf8; color: #0f172a; font-weight: 600; cursor: pointer; }
+
+.error-banner { background: #7f1d1d; color: #fecaca; padding: 10px 20px; font-size: 0.9rem; }
+
+.grid { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; padding: 16px; flex: 1; overflow: hidden; }
+.panel { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 16px; display: flex; flex-direction: column; overflow: hidden; }
+.panel h2 { margin: 0 0 12px; font-size: 1.05rem; color: #94a3b8; }
+
+.messages { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding-right: 6px; }
+.msg { padding: 10px 14px; border-radius: 8px; max-width: 88%; white-space: pre-wrap; line-height: 1.45; }
+.msg.user { align-self: flex-end; background: #0284c7; color: #fff; }
+.msg.assistant { align-self: flex-start; background: #0f172a; border: 1px solid #334155; }
+.msg-role { font-size: 0.75rem; opacity: 0.7; margin-bottom: 4px; }
+
+.tool-traces { display: flex; flex-direction: column; gap: 6px; margin-bottom: 8px; }
+.trace-chip { background: #1e293b; border-left: 3px solid #38bdf8; padding: 6px 8px; border-radius: 4px; font-size: 0.78rem; display: flex; flex-direction: column; gap: 2px; }
+.trace-chip code { color: #94a3b8; word-break: break-all; }
+
+.chat-form { display: flex; gap: 8px; margin-top: 12px; }
+.chat-form input { flex: 1; padding: 10px 12px; border-radius: 8px; border: 1px solid #475569; background: #0f172a; color: #f8fafc; }
+.chat-form button { padding: 10px 18px; border-radius: 8px; border: none; background: #38bdf8; color: #0f172a; font-weight: 700; cursor: pointer; }
+
+.side-panel { overflow-y: auto; }
+.muted { color: #94a3b8; font-size: 0.85rem; }
+.cart-box, .preview-box, .order-card { background: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 12px; margin-bottom: 12px; }
+.restaurant-title { font-weight: 700; margin-bottom: 10px; color: #38bdf8; }
+.cart-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid #1e293b; }
+.qty-controls { display: flex; align-items: center; gap: 6px; }
+.qty-controls button { width: 24px; height: 24px; border-radius: 4px; border: 1px solid #475569; background: #1e293b; color: #fff; cursor: pointer; }
+.cart-total { display: flex; justify-content: space-between; margin-top: 10px; font-size: 1.05rem; }
+.warn { margin-top: 8px; padding: 6px 8px; background: #78350f; color: #fde68a; border-radius: 6px; font-size: 0.82rem; }
+
+.primary-btn, .confirm-btn { width: 100%; margin-top: 10px; padding: 9px; border-radius: 6px; border: none; font-weight: 700; cursor: pointer; }
+.primary-btn { background: #38bdf8; color: #0f172a; }
+.confirm-btn { background: #22c55e; color: #052e16; }
+.confirm-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.checkbox-row { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 0.85rem; }
+
+.order-header { display: flex; justify-content: space-between; margin-bottom: 4px; }
+.order-actions { display: flex; gap: 8px; margin-top: 8px; }
+.order-actions button { padding: 5px 10px; border-radius: 5px; border: 1px solid #475569; background: #1e293b; color: #e2e8f0; cursor: pointer; font-size: 0.8rem; }
